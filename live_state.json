@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 14:44:50 UTC",
+  "updated_at": "2026-12-04 22:29:21 UTC",
   "wallet_address": "0x0A96Fe63357c83640445Fd1Ee9d210B334b94052",
   "earnings_monitor": {
     "total_wallet_usd": 0.11,
@@ -79,47 +79,47 @@
   "signals": [
     {
       "symbol": "BTCUSDT",
-      "price": 51348.9,
-      "ema20_1h": 52084.79,
-      "ema50_1h": 54176.42,
-      "rsi14_1h": 40.9,
-      "obi_20_pct": 0.5,
-      "cvd_pct": -5.4,
+      "price": 48165.75,
+      "ema20_1h": 50459.59,
+      "ema50_1h": 52847.72,
+      "rsi14_1h": 26.3,
+      "obi_20_pct": -98.1,
+      "cvd_pct": 72.5,
       "regime": "BEAR_TREND",
-      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
+      "signal": "LONG (Oversold RSI Absorption Bounce)"
     },
     {
       "symbol": "ETHUSDT",
-      "price": 1570.0,
-      "ema20_1h": 1576.96,
-      "ema50_1h": 1599.09,
-      "rsi14_1h": 45.9,
-      "obi_20_pct": -70.3,
-      "cvd_pct": 18.8,
+      "price": 1498.95,
+      "ema20_1h": 1552.4,
+      "ema50_1h": 1582.9,
+      "rsi14_1h": 29.2,
+      "obi_20_pct": 27.2,
+      "cvd_pct": 10.8,
       "regime": "BEAR_TREND",
-      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
+      "signal": "LONG (Oversold RSI Absorption Bounce)"
     },
     {
       "symbol": "SOLUSDT",
-      "price": 65.05,
-      "ema20_1h": 67.08,
-      "ema50_1h": 68.37,
-      "rsi14_1h": 35.3,
-      "obi_20_pct": -7.6,
-      "cvd_pct": 15.6,
+      "price": 60.66,
+      "ema20_1h": 64.43,
+      "ema50_1h": 66.75,
+      "rsi14_1h": 21.5,
+      "obi_20_pct": 26.3,
+      "cvd_pct": 27.7,
       "regime": "BEAR_TREND",
-      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
+      "signal": "LONG (Oversold RSI Absorption Bounce)"
     },
     {
       "symbol": "BNBUSDT",
-      "price": 503.61,
-      "ema20_1h": 509.62,
-      "ema50_1h": 524.88,
-      "rsi14_1h": 40.3,
-      "obi_20_pct": -43.8,
-      "cvd_pct": 11.1,
+      "price": 472.55,
+      "ema20_1h": 494.55,
+      "ema50_1h": 513.49,
+      "rsi14_1h": 24.0,
+      "obi_20_pct": 8.0,
+      "cvd_pct": 75.4,
       "regime": "BEAR_TREND",
-      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
+      "signal": "LONG (Oversold RSI Absorption Bounce)"
     }
   ]
 }
