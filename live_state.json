@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 04:18:47 UTC",
+  "updated_at": "2026-12-05 14:18:02 UTC",
   "wallet_address": "0x0A96Fe63357c83640445Fd1Ee9d210B334b94052",
   "earnings_monitor": {
     "total_wallet_usd": 0.1,
@@ -79,47 +79,47 @@
   "signals": [
     {
       "symbol": "BTCUSDT",
-      "price": 44411.15,
-      "ema20_1h": 47526.6,
-      "ema50_1h": 50904.71,
-      "rsi14_1h": 24.0,
-      "obi_20_pct": 71.8,
-      "cvd_pct": 9.4,
+      "price": 43414.6,
+      "ema20_1h": 45033.57,
+      "ema50_1h": 48530.2,
+      "rsi14_1h": 36.0,
+      "obi_20_pct": 44.5,
+      "cvd_pct": 6.0,
       "regime": "BEAR_TREND",
-      "signal": "LONG (Oversold RSI Absorption Bounce)"
+      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "ETHUSDT",
-      "price": 1397.72,
-      "ema20_1h": 1474.76,
-      "ema50_1h": 1538.1,
-      "rsi14_1h": 27.6,
-      "obi_20_pct": -53.5,
-      "cvd_pct": -63.3,
+      "price": 1324.6,
+      "ema20_1h": 1401.19,
+      "ema50_1h": 1480.83,
+      "rsi14_1h": 30.8,
+      "obi_20_pct": 53.2,
+      "cvd_pct": 32.6,
       "regime": "BEAR_TREND",
       "signal": "LONG (Oversold RSI Absorption Bounce)"
     },
     {
       "symbol": "SOLUSDT",
-      "price": 56.7,
-      "ema20_1h": 60.56,
-      "ema50_1h": 64.37,
-      "rsi14_1h": 27.6,
-      "obi_20_pct": -30.4,
-      "cvd_pct": -8.5,
+      "price": 56.36,
+      "ema20_1h": 57.89,
+      "ema50_1h": 61.71,
+      "rsi14_1h": 37.9,
+      "obi_20_pct": 20.6,
+      "cvd_pct": 12.3,
       "regime": "BEAR_TREND",
-      "signal": "LONG (Oversold RSI Absorption Bounce)"
+      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "BNBUSDT",
-      "price": 430.25,
-      "ema20_1h": 462.38,
-      "ema50_1h": 493.92,
-      "rsi14_1h": 20.8,
-      "obi_20_pct": 49.8,
-      "cvd_pct": -7.2,
+      "price": 426.36,
+      "ema20_1h": 442.66,
+      "ema50_1h": 473.64,
+      "rsi14_1h": 34.0,
+      "obi_20_pct": -39.8,
+      "cvd_pct": 5.8,
       "regime": "BEAR_TREND",
-      "signal": "LONG (Oversold RSI Absorption Bounce)"
+      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     }
   ]
 }
