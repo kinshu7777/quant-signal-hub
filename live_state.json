@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-06 21:50:04 UTC",
+  "updated_at": "2026-12-07 03:25:25 UTC",
   "wallet_address": "0x0A96Fe63357c83640445Fd1Ee9d210B334b94052",
   "earnings_monitor": {
-    "total_wallet_usd": 0.15,
+    "total_wallet_usd": 0.16,
     "ready_for_user_trade_approval": false,
     "trading_lock_state": "STANDBY_AWAITING_USER_COMMAND",
     "any_bounty_merged": false,
@@ -22,7 +22,7 @@
         "tokens": {
           "USDC": 0.0826
         },
-        "usd": 0.15
+        "usd": 0.16
       },
       "Arbitrum": {
         "native": 0.0,
@@ -58,66 +58,66 @@
         "label": "Issue #45 - Dockerize Go App",
         "state": "OPEN",
         "comments": 0,
-        "url": null
+        "url": "https://github.com/golang-cafe/job-board/pull/211"
       },
       {
         "pr": 212,
         "label": "Issue #97 - $100 Twitter API v2 Scheduler",
         "state": "OPEN",
         "comments": 0,
-        "url": null
+        "url": "https://github.com/golang-cafe/job-board/pull/212"
       },
       {
         "pr": 213,
         "label": "Issue #91 - $100 LinkedIn Share Jobs API",
         "state": "OPEN",
         "comments": 0,
-        "url": null
+        "url": "https://github.com/golang-cafe/job-board/pull/213"
       }
     ]
   },
   "signals": [
     {
       "symbol": "BTCUSDT",
-      "price": 46600.83,
-      "ema20_1h": 45612.53,
-      "ema50_1h": 45745.46,
-      "rsi14_1h": 60.9,
-      "obi_20_pct": 91.1,
-      "cvd_pct": -64.3,
-      "regime": "BEAR_TREND",
+      "price": 46961.45,
+      "ema20_1h": 46058.52,
+      "ema50_1h": 45864.04,
+      "rsi14_1h": 59.1,
+      "obi_20_pct": 73.1,
+      "cvd_pct": -21.8,
+      "regime": "BULL_TREND",
       "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "ETHUSDT",
-      "price": 1443.39,
-      "ema20_1h": 1419.92,
-      "ema50_1h": 1421.42,
-      "rsi14_1h": 59.4,
-      "obi_20_pct": 50.3,
-      "cvd_pct": -18.9,
-      "regime": "BEAR_TREND",
+      "price": 1467.08,
+      "ema20_1h": 1432.57,
+      "ema50_1h": 1425.5,
+      "rsi14_1h": 63.0,
+      "obi_20_pct": 71.4,
+      "cvd_pct": -31.4,
+      "regime": "BULL_TREND",
       "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "SOLUSDT",
-      "price": 61.81,
-      "ema20_1h": 60.58,
-      "ema50_1h": 60.21,
-      "rsi14_1h": 60.7,
-      "obi_20_pct": 1.9,
-      "cvd_pct": -55.0,
+      "price": 61.41,
+      "ema20_1h": 60.83,
+      "ema50_1h": 60.17,
+      "rsi14_1h": 55.4,
+      "obi_20_pct": -11.2,
+      "cvd_pct": -34.2,
       "regime": "BULL_TREND",
       "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "BNBUSDT",
-      "price": 461.93,
-      "ema20_1h": 451.01,
-      "ema50_1h": 450.85,
-      "rsi14_1h": 63.9,
-      "obi_20_pct": -13.1,
-      "cvd_pct": 33.2,
+      "price": 460.14,
+      "ema20_1h": 454.78,
+      "ema50_1h": 452.2,
+      "rsi14_1h": 57.5,
+      "obi_20_pct": -45.2,
+      "cvd_pct": 56.7,
       "regime": "BULL_TREND",
       "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     }
