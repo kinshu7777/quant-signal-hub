@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 00:03:03 UTC",
+  "updated_at": "2026-12-11 14:57:56 UTC",
   "wallet_address": "0x0A96Fe63357c83640445Fd1Ee9d210B334b94052",
   "earnings_monitor": {
     "total_wallet_usd": 0.15,
@@ -79,45 +79,45 @@
   "signals": [
     {
       "symbol": "BTCUSDT",
-      "price": 46930.49,
-      "ema20_1h": 47721.7,
-      "ema50_1h": 48120.91,
-      "rsi14_1h": 32.4,
-      "obi_20_pct": -57.2,
-      "cvd_pct": 39.4,
+      "price": 45791.76,
+      "ema20_1h": 46893.65,
+      "ema50_1h": 47495.81,
+      "rsi14_1h": 31.1,
+      "obi_20_pct": -86.5,
+      "cvd_pct": -15.9,
       "regime": "BEAR_TREND",
-      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
+      "signal": "LONG (Oversold RSI Absorption Bounce)"
     },
     {
       "symbol": "ETHUSDT",
-      "price": 1450.15,
-      "ema20_1h": 1464.9,
-      "ema50_1h": 1465.29,
-      "rsi14_1h": 40.8,
-      "obi_20_pct": 39.7,
-      "cvd_pct": 41.4,
+      "price": 1418.02,
+      "ema20_1h": 1450.83,
+      "ema50_1h": 1456.15,
+      "rsi14_1h": 34.6,
+      "obi_20_pct": 63.8,
+      "cvd_pct": 26.1,
       "regime": "BEAR_TREND",
       "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "SOLUSDT",
-      "price": 58.03,
-      "ema20_1h": 59.33,
-      "ema50_1h": 59.96,
-      "rsi14_1h": 30.3,
-      "obi_20_pct": 38.3,
-      "cvd_pct": 33.7,
+      "price": 56.18,
+      "ema20_1h": 57.77,
+      "ema50_1h": 58.83,
+      "rsi14_1h": 28.5,
+      "obi_20_pct": 0.2,
+      "cvd_pct": 39.5,
       "regime": "BEAR_TREND",
       "signal": "LONG (Oversold RSI Absorption Bounce)"
     },
     {
       "symbol": "BNBUSDT",
-      "price": 441.0,
-      "ema20_1h": 444.95,
-      "ema50_1h": 447.37,
-      "rsi14_1h": 39.2,
-      "obi_20_pct": -61.8,
-      "cvd_pct": -7.5,
+      "price": 435.25,
+      "ema20_1h": 441.71,
+      "ema50_1h": 444.48,
+      "rsi14_1h": 36.8,
+      "obi_20_pct": -29.9,
+      "cvd_pct": -17.0,
       "regime": "BEAR_TREND",
       "signal": "SHORT (Trend + Orderflow Aligned)"
     }
