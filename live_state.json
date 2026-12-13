@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-13 00:01:02 UTC",
+  "updated_at": "2026-12-13 13:20:24 UTC",
   "wallet_address": "0x0A96Fe63357c83640445Fd1Ee9d210B334b94052",
   "earnings_monitor": {
-    "total_wallet_usd": 0.15,
+    "total_wallet_usd": 0.16,
     "ready_for_user_trade_approval": false,
     "trading_lock_state": "STANDBY_AWAITING_USER_COMMAND",
     "any_bounty_merged": false,
@@ -22,7 +22,7 @@
         "tokens": {
           "USDC": 0.0826
         },
-        "usd": 0.15
+        "usd": 0.16
       },
       "Arbitrum": {
         "native": 0.0,
@@ -79,47 +79,47 @@
   "signals": [
     {
       "symbol": "BTCUSDT",
-      "price": 47674.36,
-      "ema20_1h": 47704.26,
-      "ema50_1h": 47530.43,
-      "rsi14_1h": 50.7,
-      "obi_20_pct": 72.0,
-      "cvd_pct": 35.8,
+      "price": 47774.73,
+      "ema20_1h": 47926.6,
+      "ema50_1h": 47640.29,
+      "rsi14_1h": 47.7,
+      "obi_20_pct": -20.3,
+      "cvd_pct": -35.9,
+      "regime": "BULL_TREND",
+      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "price": 1474.0,
+      "ema20_1h": 1473.99,
+      "ema50_1h": 1465.75,
+      "rsi14_1h": 51.9,
+      "obi_20_pct": 74.3,
+      "cvd_pct": 69.4,
       "regime": "BULL_TREND",
       "signal": "LONG (Trend + Orderflow Aligned)"
     },
     {
-      "symbol": "ETHUSDT",
-      "price": 1459.63,
-      "ema20_1h": 1462.23,
-      "ema50_1h": 1459.85,
-      "rsi14_1h": 48.3,
-      "obi_20_pct": 72.9,
-      "cvd_pct": 42.7,
-      "regime": "BEAR_TREND",
-      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
-    },
-    {
       "symbol": "SOLUSDT",
-      "price": 57.12,
-      "ema20_1h": 57.58,
-      "ema50_1h": 57.85,
-      "rsi14_1h": 38.5,
-      "obi_20_pct": -16.7,
-      "cvd_pct": -35.2,
+      "price": 57.41,
+      "ema20_1h": 57.67,
+      "ema50_1h": 57.64,
+      "rsi14_1h": 44.3,
+      "obi_20_pct": -13.1,
+      "cvd_pct": -34.5,
       "regime": "BEAR_TREND",
       "signal": "SHORT (Trend + Orderflow Aligned)"
     },
     {
       "symbol": "BNBUSDT",
-      "price": 450.17,
-      "ema20_1h": 449.83,
-      "ema50_1h": 447.89,
-      "rsi14_1h": 53.3,
-      "obi_20_pct": -40.5,
-      "cvd_pct": -18.7,
+      "price": 450.4,
+      "ema20_1h": 451.94,
+      "ema50_1h": 449.44,
+      "rsi14_1h": 46.0,
+      "obi_20_pct": 38.4,
+      "cvd_pct": 35.9,
       "regime": "BULL_TREND",
-      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
+      "signal": "LONG (Trend + Orderflow Aligned)"
     }
   ]
 }
