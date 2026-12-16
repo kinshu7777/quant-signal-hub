@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 08:01:29 UTC",
+  "updated_at": "2026-12-16 18:54:32 UTC",
   "wallet_address": "0x0A96Fe63357c83640445Fd1Ee9d210B334b94052",
   "earnings_monitor": {
     "total_wallet_usd": 0.15,
@@ -79,45 +79,45 @@
   "signals": [
     {
       "symbol": "BTCUSDT",
-      "price": 44525.89,
-      "ema20_1h": 44893.14,
-      "ema50_1h": 45520.82,
-      "rsi14_1h": 41.3,
-      "obi_20_pct": -53.2,
-      "cvd_pct": -26.6,
+      "price": 43431.7,
+      "ema20_1h": 43921.17,
+      "ema50_1h": 44784.37,
+      "rsi14_1h": 40.1,
+      "obi_20_pct": 63.7,
+      "cvd_pct": 61.6,
       "regime": "BEAR_TREND",
-      "signal": "SHORT (Trend + Orderflow Aligned)"
+      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "ETHUSDT",
-      "price": 1393.42,
-      "ema20_1h": 1397.13,
-      "ema50_1h": 1410.05,
-      "rsi14_1h": 46.7,
-      "obi_20_pct": -89.3,
-      "cvd_pct": 14.9,
+      "price": 1344.06,
+      "ema20_1h": 1362.44,
+      "ema50_1h": 1389.59,
+      "rsi14_1h": 39.7,
+      "obi_20_pct": -87.9,
+      "cvd_pct": 42.0,
       "regime": "BEAR_TREND",
       "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "SOLUSDT",
-      "price": 55.74,
-      "ema20_1h": 55.67,
-      "ema50_1h": 56.06,
-      "rsi14_1h": 50.0,
-      "obi_20_pct": -15.2,
-      "cvd_pct": 28.3,
+      "price": 53.98,
+      "ema20_1h": 54.81,
+      "ema50_1h": 55.53,
+      "rsi14_1h": 39.2,
+      "obi_20_pct": -24.3,
+      "cvd_pct": -39.2,
       "regime": "BEAR_TREND",
-      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
+      "signal": "SHORT (Trend + Orderflow Aligned)"
     },
     {
       "symbol": "BNBUSDT",
-      "price": 430.93,
-      "ema20_1h": 433.13,
-      "ema50_1h": 436.07,
-      "rsi14_1h": 43.7,
-      "obi_20_pct": 5.3,
-      "cvd_pct": 32.9,
+      "price": 423.84,
+      "ema20_1h": 426.55,
+      "ema50_1h": 431.58,
+      "rsi14_1h": 42.1,
+      "obi_20_pct": -13.6,
+      "cvd_pct": 91.8,
       "regime": "BEAR_TREND",
       "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     }
