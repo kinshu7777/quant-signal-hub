@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 16:45:21 UTC",
+  "updated_at": "2026-12-16 08:01:29 UTC",
   "wallet_address": "0x0A96Fe63357c83640445Fd1Ee9d210B334b94052",
   "earnings_monitor": {
     "total_wallet_usd": 0.15,
@@ -79,45 +79,45 @@
   "signals": [
     {
       "symbol": "BTCUSDT",
-      "price": 44976.0,
-      "ema20_1h": 45380.18,
-      "ema50_1h": 46195.18,
-      "rsi14_1h": 41.6,
-      "obi_20_pct": -11.0,
-      "cvd_pct": 84.0,
+      "price": 44525.89,
+      "ema20_1h": 44893.14,
+      "ema50_1h": 45520.82,
+      "rsi14_1h": 41.3,
+      "obi_20_pct": -53.2,
+      "cvd_pct": -26.6,
       "regime": "BEAR_TREND",
-      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
+      "signal": "SHORT (Trend + Orderflow Aligned)"
     },
     {
       "symbol": "ETHUSDT",
-      "price": 1384.55,
-      "ema20_1h": 1394.36,
-      "ema50_1h": 1422.12,
-      "rsi14_1h": 40.6,
-      "obi_20_pct": 73.7,
-      "cvd_pct": 16.3,
+      "price": 1393.42,
+      "ema20_1h": 1397.13,
+      "ema50_1h": 1410.05,
+      "rsi14_1h": 46.7,
+      "obi_20_pct": -89.3,
+      "cvd_pct": 14.9,
       "regime": "BEAR_TREND",
       "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "SOLUSDT",
-      "price": 55.52,
-      "ema20_1h": 55.86,
-      "ema50_1h": 56.49,
-      "rsi14_1h": 43.2,
-      "obi_20_pct": -10.2,
-      "cvd_pct": 47.3,
+      "price": 55.74,
+      "ema20_1h": 55.67,
+      "ema50_1h": 56.06,
+      "rsi14_1h": 50.0,
+      "obi_20_pct": -15.2,
+      "cvd_pct": 28.3,
       "regime": "BEAR_TREND",
       "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "BNBUSDT",
-      "price": 431.16,
-      "ema20_1h": 432.48,
-      "ema50_1h": 438.78,
-      "rsi14_1h": 45.1,
-      "obi_20_pct": 13.4,
-      "cvd_pct": -2.4,
+      "price": 430.93,
+      "ema20_1h": 433.13,
+      "ema50_1h": 436.07,
+      "rsi14_1h": 43.7,
+      "obi_20_pct": 5.3,
+      "cvd_pct": 32.9,
       "regime": "BEAR_TREND",
       "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     }
