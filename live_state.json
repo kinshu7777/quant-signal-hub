@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 17:41:32 UTC",
+  "updated_at": "2026-12-18 21:55:11 UTC",
   "wallet_address": "0x0A96Fe63357c83640445Fd1Ee9d210B334b94052",
   "earnings_monitor": {
     "total_wallet_usd": 0.16,
@@ -79,45 +79,45 @@
   "signals": [
     {
       "symbol": "BTCUSDT",
-      "price": 45720.82,
-      "ema20_1h": 44992.17,
-      "ema50_1h": 44904.81,
-      "rsi14_1h": 60.1,
-      "obi_20_pct": -84.7,
-      "cvd_pct": 20.2,
+      "price": 46156.11,
+      "ema20_1h": 45273.7,
+      "ema50_1h": 44985.03,
+      "rsi14_1h": 64.4,
+      "obi_20_pct": -75.2,
+      "cvd_pct": 64.3,
       "regime": "BULL_TREND",
       "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "ETHUSDT",
-      "price": 1498.54,
-      "ema20_1h": 1454.96,
-      "ema50_1h": 1434.85,
-      "rsi14_1h": 67.9,
-      "obi_20_pct": -78.1,
-      "cvd_pct": -92.6,
+      "price": 1528.67,
+      "ema20_1h": 1472.36,
+      "ema50_1h": 1443.4,
+      "rsi14_1h": 73.9,
+      "obi_20_pct": -41.6,
+      "cvd_pct": 84.0,
       "regime": "BULL_TREND",
-      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
+      "signal": "SHORT (Overbought RSI Exhaustion Fade)"
     },
     {
       "symbol": "SOLUSDT",
-      "price": 57.36,
-      "ema20_1h": 56.05,
-      "ema50_1h": 55.96,
-      "rsi14_1h": 63.0,
-      "obi_20_pct": -19.3,
-      "cvd_pct": -46.8,
+      "price": 58.09,
+      "ema20_1h": 56.62,
+      "ema50_1h": 56.22,
+      "rsi14_1h": 64.9,
+      "obi_20_pct": -17.4,
+      "cvd_pct": -30.2,
       "regime": "BULL_TREND",
       "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "BNBUSDT",
-      "price": 442.6,
-      "ema20_1h": 436.56,
-      "ema50_1h": 435.24,
-      "rsi14_1h": 61.8,
-      "obi_20_pct": 0.2,
-      "cvd_pct": -17.0,
+      "price": 446.4,
+      "ema20_1h": 439.22,
+      "ema50_1h": 436.18,
+      "rsi14_1h": 66.5,
+      "obi_20_pct": 14.9,
+      "cvd_pct": -10.8,
       "regime": "BULL_TREND",
       "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     }
