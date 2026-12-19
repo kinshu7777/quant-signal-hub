@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 21:55:11 UTC",
+  "updated_at": "2026-12-19 01:15:01 UTC",
   "wallet_address": "0x0A96Fe63357c83640445Fd1Ee9d210B334b94052",
   "earnings_monitor": {
     "total_wallet_usd": 0.16,
@@ -79,45 +79,45 @@
   "signals": [
     {
       "symbol": "BTCUSDT",
-      "price": 46156.11,
-      "ema20_1h": 45273.7,
-      "ema50_1h": 44985.03,
-      "rsi14_1h": 64.4,
-      "obi_20_pct": -75.2,
-      "cvd_pct": 64.3,
+      "price": 46320.35,
+      "ema20_1h": 45518.93,
+      "ema50_1h": 45106.49,
+      "rsi14_1h": 65.2,
+      "obi_20_pct": 89.6,
+      "cvd_pct": 59.3,
       "regime": "BULL_TREND",
       "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "ETHUSDT",
-      "price": 1528.67,
-      "ema20_1h": 1472.36,
-      "ema50_1h": 1443.4,
-      "rsi14_1h": 73.9,
-      "obi_20_pct": -41.6,
-      "cvd_pct": 84.0,
+      "price": 1546.8,
+      "ema20_1h": 1492.16,
+      "ema50_1h": 1453.74,
+      "rsi14_1h": 74.3,
+      "obi_20_pct": -53.5,
+      "cvd_pct": 77.7,
       "regime": "BULL_TREND",
       "signal": "SHORT (Overbought RSI Exhaustion Fade)"
     },
     {
       "symbol": "SOLUSDT",
-      "price": 58.09,
-      "ema20_1h": 56.62,
-      "ema50_1h": 56.22,
-      "rsi14_1h": 64.9,
-      "obi_20_pct": -17.4,
-      "cvd_pct": -30.2,
+      "price": 59.05,
+      "ema20_1h": 57.23,
+      "ema50_1h": 56.48,
+      "rsi14_1h": 68.6,
+      "obi_20_pct": 16.4,
+      "cvd_pct": -2.1,
       "regime": "BULL_TREND",
-      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
+      "signal": "SHORT (Overbought RSI Exhaustion Fade)"
     },
     {
       "symbol": "BNBUSDT",
-      "price": 446.4,
-      "ema20_1h": 439.22,
-      "ema50_1h": 436.18,
-      "rsi14_1h": 66.5,
-      "obi_20_pct": 14.9,
-      "cvd_pct": -10.8,
+      "price": 447.6,
+      "ema20_1h": 441.29,
+      "ema50_1h": 437.23,
+      "rsi14_1h": 65.5,
+      "obi_20_pct": 2.1,
+      "cvd_pct": -5.9,
       "regime": "BULL_TREND",
       "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     }
