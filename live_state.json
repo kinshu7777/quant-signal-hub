@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 06:17:22 UTC",
+  "updated_at": "2026-12-19 13:12:50 UTC",
   "wallet_address": "0x0A96Fe63357c83640445Fd1Ee9d210B334b94052",
   "earnings_monitor": {
     "total_wallet_usd": 0.16,
@@ -58,66 +58,66 @@
         "label": "Issue #45 - Dockerize Go App",
         "state": "OPEN",
         "comments": 0,
-        "url": null
+        "url": "https://github.com/golang-cafe/job-board/pull/211"
       },
       {
         "pr": 212,
         "label": "Issue #97 - $100 Twitter API v2 Scheduler",
         "state": "OPEN",
         "comments": 0,
-        "url": null
+        "url": "https://github.com/golang-cafe/job-board/pull/212"
       },
       {
         "pr": 213,
         "label": "Issue #91 - $100 LinkedIn Share Jobs API",
         "state": "OPEN",
         "comments": 0,
-        "url": null
+        "url": "https://github.com/golang-cafe/job-board/pull/213"
       }
     ]
   },
   "signals": [
     {
       "symbol": "BTCUSDT",
-      "price": 46997.87,
-      "ema20_1h": 46121.53,
-      "ema50_1h": 45498.39,
-      "rsi14_1h": 68.2,
-      "obi_20_pct": 57.2,
-      "cvd_pct": 43.2,
+      "price": 47316.48,
+      "ema20_1h": 46665.9,
+      "ema50_1h": 45993.03,
+      "rsi14_1h": 69.2,
+      "obi_20_pct": -0.1,
+      "cvd_pct": 65.1,
       "regime": "BULL_TREND",
       "signal": "SHORT (Overbought RSI Exhaustion Fade)"
     },
     {
       "symbol": "ETHUSDT",
-      "price": 1564.89,
-      "ema20_1h": 1520.23,
-      "ema50_1h": 1475.1,
-      "rsi14_1h": 74.2,
-      "obi_20_pct": 41.3,
-      "cvd_pct": 49.6,
+      "price": 1565.19,
+      "ema20_1h": 1543.92,
+      "ema50_1h": 1501.0,
+      "rsi14_1h": 68.8,
+      "obi_20_pct": 46.7,
+      "cvd_pct": -14.9,
       "regime": "BULL_TREND",
       "signal": "SHORT (Overbought RSI Exhaustion Fade)"
     },
     {
       "symbol": "SOLUSDT",
-      "price": 60.23,
-      "ema20_1h": 58.31,
-      "ema50_1h": 57.06,
-      "rsi14_1h": 72.6,
-      "obi_20_pct": 17.8,
-      "cvd_pct": 12.3,
+      "price": 60.36,
+      "ema20_1h": 59.3,
+      "ema50_1h": 57.96,
+      "rsi14_1h": 67.7,
+      "obi_20_pct": 8.9,
+      "cvd_pct": -26.4,
       "regime": "BULL_TREND",
-      "signal": "SHORT (Overbought RSI Exhaustion Fade)"
+      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "BNBUSDT",
-      "price": 452.9,
-      "ema20_1h": 445.95,
-      "ema50_1h": 440.52,
-      "rsi14_1h": 69.2,
-      "obi_20_pct": -13.3,
-      "cvd_pct": 18.0,
+      "price": 455.7,
+      "ema20_1h": 450.94,
+      "ema50_1h": 444.83,
+      "rsi14_1h": 68.5,
+      "obi_20_pct": -2.0,
+      "cvd_pct": 32.7,
       "regime": "BULL_TREND",
       "signal": "SHORT (Overbought RSI Exhaustion Fade)"
     }
