@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 19:15:21 UTC",
+  "updated_at": "2026-12-22 23:51:46 UTC",
   "wallet_address": "0x0A96Fe63357c83640445Fd1Ee9d210B334b94052",
   "earnings_monitor": {
     "total_wallet_usd": 0.16,
@@ -79,46 +79,46 @@
   "signals": [
     {
       "symbol": "BTCUSDT",
-      "price": 45212.68,
-      "ema20_1h": 45290.07,
-      "ema50_1h": 45494.9,
-      "rsi14_1h": 48.1,
-      "obi_20_pct": -34.2,
-      "cvd_pct": -80.9,
+      "price": 47999.99,
+      "ema20_1h": 46200.36,
+      "ema50_1h": 45864.41,
+      "rsi14_1h": 68.4,
+      "obi_20_pct": -91.4,
+      "cvd_pct": -8.0,
+      "regime": "BULL_TREND",
+      "signal": "SHORT (Overbought RSI Exhaustion Fade)"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "price": 1547.83,
+      "ema20_1h": 1499.82,
+      "ema50_1h": 1500.33,
+      "rsi14_1h": 65.5,
+      "obi_20_pct": -86.5,
+      "cvd_pct": -43.1,
       "regime": "BEAR_TREND",
       "signal": "SHORT (Trend + Orderflow Aligned)"
     },
     {
-      "symbol": "ETHUSDT",
-      "price": 1472.39,
-      "ema20_1h": 1474.9,
-      "ema50_1h": 1491.34,
-      "rsi14_1h": 47.0,
-      "obi_20_pct": 10.0,
-      "cvd_pct": 30.1,
-      "regime": "BEAR_TREND",
-      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
-    },
-    {
       "symbol": "SOLUSDT",
-      "price": 57.39,
-      "ema20_1h": 57.49,
-      "ema50_1h": 58.0,
-      "rsi14_1h": 47.4,
-      "obi_20_pct": 4.5,
-      "cvd_pct": -4.9,
-      "regime": "BEAR_TREND",
+      "price": 60.4,
+      "ema20_1h": 58.64,
+      "ema50_1h": 58.46,
+      "rsi14_1h": 63.1,
+      "obi_20_pct": 9.3,
+      "cvd_pct": -14.9,
+      "regime": "BULL_TREND",
       "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "BNBUSDT",
-      "price": 442.3,
-      "ema20_1h": 442.36,
-      "ema50_1h": 443.8,
-      "rsi14_1h": 49.4,
-      "obi_20_pct": 10.3,
-      "cvd_pct": -2.4,
-      "regime": "BEAR_TREND",
+      "price": 461.0,
+      "ema20_1h": 448.95,
+      "ema50_1h": 446.41,
+      "rsi14_1h": 66.9,
+      "obi_20_pct": -29.2,
+      "cvd_pct": 48.1,
+      "regime": "BULL_TREND",
       "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     }
   ]
