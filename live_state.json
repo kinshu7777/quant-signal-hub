@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 10:23:14 UTC",
+  "updated_at": "2026-12-25 17:42:16 UTC",
   "wallet_address": "0x0A96Fe63357c83640445Fd1Ee9d210B334b94052",
   "earnings_monitor": {
     "total_wallet_usd": 0.16,
@@ -79,47 +79,47 @@
   "signals": [
     {
       "symbol": "BTCUSDT",
-      "price": 50424.11,
-      "ema20_1h": 49416.58,
-      "ema50_1h": 48686.91,
-      "rsi14_1h": 74.7,
-      "obi_20_pct": -86.5,
-      "cvd_pct": 33.2,
+      "price": 49365.05,
+      "ema20_1h": 49549.55,
+      "ema50_1h": 48885.8,
+      "rsi14_1h": 49.5,
+      "obi_20_pct": 94.7,
+      "cvd_pct": 13.0,
       "regime": "BULL_TREND",
-      "signal": "SHORT (Overbought RSI Exhaustion Fade)"
+      "signal": "LONG (Trend + Orderflow Aligned)"
     },
     {
       "symbol": "ETHUSDT",
-      "price": 1599.12,
-      "ema20_1h": 1571.4,
-      "ema50_1h": 1557.03,
-      "rsi14_1h": 70.2,
-      "obi_20_pct": -5.8,
-      "cvd_pct": -66.0,
+      "price": 1569.22,
+      "ema20_1h": 1578.22,
+      "ema50_1h": 1562.64,
+      "rsi14_1h": 47.1,
+      "obi_20_pct": -1.4,
+      "cvd_pct": -10.5,
       "regime": "BULL_TREND",
-      "signal": "SHORT (Overbought RSI Exhaustion Fade)"
+      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "SOLUSDT",
-      "price": 62.15,
-      "ema20_1h": 61.32,
-      "ema50_1h": 60.64,
-      "rsi14_1h": 68.6,
-      "obi_20_pct": -32.8,
-      "cvd_pct": 64.6,
+      "price": 60.83,
+      "ema20_1h": 61.35,
+      "ema50_1h": 60.7,
+      "rsi14_1h": 44.1,
+      "obi_20_pct": -5.7,
+      "cvd_pct": -67.4,
       "regime": "BULL_TREND",
-      "signal": "SHORT (Overbought RSI Exhaustion Fade)"
+      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "BNBUSDT",
-      "price": 472.6,
-      "ema20_1h": 465.85,
-      "ema50_1h": 462.07,
-      "rsi14_1h": 70.1,
-      "obi_20_pct": 23.5,
-      "cvd_pct": 11.7,
+      "price": 464.8,
+      "ema20_1h": 466.64,
+      "ema50_1h": 462.66,
+      "rsi14_1h": 48.1,
+      "obi_20_pct": -4.6,
+      "cvd_pct": -4.9,
       "regime": "BULL_TREND",
-      "signal": "SHORT (Overbought RSI Exhaustion Fade)"
+      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     }
   ]
 }
