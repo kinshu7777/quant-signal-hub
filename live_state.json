@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 16:19:03 UTC",
+  "updated_at": "2026-12-26 20:50:37 UTC",
   "wallet_address": "0x0A96Fe63357c83640445Fd1Ee9d210B334b94052",
   "earnings_monitor": {
     "total_wallet_usd": 0.16,
@@ -79,45 +79,45 @@
   "signals": [
     {
       "symbol": "BTCUSDT",
-      "price": 49373.05,
-      "ema20_1h": 49356.31,
-      "ema50_1h": 49229.87,
-      "rsi14_1h": 50.8,
-      "obi_20_pct": 27.9,
-      "cvd_pct": 98.6,
+      "price": 49438.29,
+      "ema20_1h": 49401.5,
+      "ema50_1h": 49312.93,
+      "rsi14_1h": 51.3,
+      "obi_20_pct": -33.7,
+      "cvd_pct": -76.4,
       "regime": "BULL_TREND",
-      "signal": "LONG (Trend + Orderflow Aligned)"
+      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "ETHUSDT",
-      "price": 1576.64,
-      "ema20_1h": 1574.02,
-      "ema50_1h": 1571.53,
-      "rsi14_1h": 52.6,
-      "obi_20_pct": 35.8,
-      "cvd_pct": -4.2,
+      "price": 1580.27,
+      "ema20_1h": 1576.35,
+      "ema50_1h": 1575.42,
+      "rsi14_1h": 53.8,
+      "obi_20_pct": -46.1,
+      "cvd_pct": -11.7,
       "regime": "BULL_TREND",
       "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "SOLUSDT",
-      "price": 60.03,
+      "price": 60.28,
       "ema20_1h": 60.32,
-      "ema50_1h": 60.55,
-      "rsi14_1h": 41.9,
-      "obi_20_pct": 39.8,
-      "cvd_pct": -31.5,
+      "ema50_1h": 60.58,
+      "rsi14_1h": 47.3,
+      "obi_20_pct": -18.0,
+      "cvd_pct": 37.8,
       "regime": "BEAR_TREND",
       "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "BNBUSDT",
-      "price": 466.4,
-      "ema20_1h": 465.58,
-      "ema50_1h": 464.81,
-      "rsi14_1h": 54.1,
-      "obi_20_pct": -26.1,
-      "cvd_pct": -69.2,
+      "price": 467.3,
+      "ema20_1h": 466.19,
+      "ema50_1h": 465.69,
+      "rsi14_1h": 55.9,
+      "obi_20_pct": -6.5,
+      "cvd_pct": 13.3,
       "regime": "BULL_TREND",
       "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     }
