@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 23:47:41 UTC",
+  "updated_at": "2026-12-28 06:15:16 UTC",
   "wallet_address": "0x0A96Fe63357c83640445Fd1Ee9d210B334b94052",
   "earnings_monitor": {
     "total_wallet_usd": 0.16,
@@ -79,47 +79,47 @@
   "signals": [
     {
       "symbol": "BTCUSDT",
-      "price": 49180.47,
-      "ema20_1h": 49694.22,
-      "ema50_1h": 49658.36,
-      "rsi14_1h": 38.1,
-      "obi_20_pct": -97.5,
-      "cvd_pct": 19.4,
+      "price": 48412.7,
+      "ema20_1h": 49131.85,
+      "ema50_1h": 49343.21,
+      "rsi14_1h": 29.8,
+      "obi_20_pct": 33.5,
+      "cvd_pct": -19.2,
       "regime": "BEAR_TREND",
-      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
+      "signal": "LONG (Oversold RSI Absorption Bounce)"
     },
     {
       "symbol": "ETHUSDT",
-      "price": 1573.88,
-      "ema20_1h": 1590.34,
-      "ema50_1h": 1588.27,
-      "rsi14_1h": 39.6,
-      "obi_20_pct": -30.8,
-      "cvd_pct": 84.6,
+      "price": 1555.78,
+      "ema20_1h": 1575.94,
+      "ema50_1h": 1579.76,
+      "rsi14_1h": 33.3,
+      "obi_20_pct": 28.2,
+      "cvd_pct": 49.5,
       "regime": "BEAR_TREND",
       "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "SOLUSDT",
-      "price": 59.68,
-      "ema20_1h": 60.38,
-      "ema50_1h": 60.53,
-      "rsi14_1h": 37.7,
-      "obi_20_pct": 18.8,
-      "cvd_pct": 18.0,
+      "price": 59.1,
+      "ema20_1h": 59.83,
+      "ema50_1h": 60.14,
+      "rsi14_1h": 33.6,
+      "obi_20_pct": 9.8,
+      "cvd_pct": -16.3,
       "regime": "BEAR_TREND",
       "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "BNBUSDT",
-      "price": 463.6,
-      "ema20_1h": 468.4,
-      "ema50_1h": 468.25,
-      "rsi14_1h": 33.2,
-      "obi_20_pct": -12.8,
-      "cvd_pct": -43.2,
+      "price": 459.4,
+      "ema20_1h": 464.48,
+      "ema50_1h": 465.93,
+      "rsi14_1h": 28.0,
+      "obi_20_pct": -10.8,
+      "cvd_pct": -5.5,
       "regime": "BEAR_TREND",
-      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
+      "signal": "LONG (Oversold RSI Absorption Bounce)"
     }
   ]
 }
