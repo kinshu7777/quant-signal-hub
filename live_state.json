@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 07:55:51 UTC",
+  "updated_at": "2026-12-31 16:22:13 UTC",
   "wallet_address": "0x0A96Fe63357c83640445Fd1Ee9d210B334b94052",
   "earnings_monitor": {
     "total_wallet_usd": 0.16,
@@ -79,47 +79,47 @@
   "signals": [
     {
       "symbol": "BTCUSDT",
-      "price": 51240.54,
-      "ema20_1h": 50090.64,
-      "ema50_1h": 49321.84,
-      "rsi14_1h": 71.2,
-      "obi_20_pct": 84.1,
-      "cvd_pct": -85.7,
-      "regime": "BULL_TREND",
-      "signal": "SHORT (Overbought RSI Exhaustion Fade)"
+      "price": 49414.06,
+      "ema20_1h": 50337.13,
+      "ema50_1h": 49729.88,
+      "rsi14_1h": 39.1,
+      "obi_20_pct": -98.0,
+      "cvd_pct": -10.7,
+      "regime": "BEAR_TREND",
+      "signal": "SHORT (Trend + Orderflow Aligned)"
     },
     {
       "symbol": "ETHUSDT",
-      "price": 1646.23,
-      "ema20_1h": 1611.65,
-      "ema50_1h": 1585.62,
-      "rsi14_1h": 71.9,
-      "obi_20_pct": -66.8,
-      "cvd_pct": -72.1,
-      "regime": "BULL_TREND",
-      "signal": "SHORT (Overbought RSI Exhaustion Fade)"
+      "price": 1597.17,
+      "ema20_1h": 1620.83,
+      "ema50_1h": 1600.3,
+      "rsi14_1h": 41.3,
+      "obi_20_pct": 75.5,
+      "cvd_pct": -3.7,
+      "regime": "BEAR_TREND",
+      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "SOLUSDT",
-      "price": 61.08,
-      "ema20_1h": 60.52,
-      "ema50_1h": 60.07,
-      "rsi14_1h": 59.2,
-      "obi_20_pct": 7.6,
-      "cvd_pct": -45.8,
-      "regime": "BULL_TREND",
+      "price": 59.43,
+      "ema20_1h": 60.81,
+      "ema50_1h": 60.43,
+      "rsi14_1h": 39.9,
+      "obi_20_pct": 41.9,
+      "cvd_pct": -38.0,
+      "regime": "BEAR_TREND",
       "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "BNBUSDT",
-      "price": 476.2,
-      "ema20_1h": 468.08,
-      "ema50_1h": 463.62,
-      "rsi14_1h": 69.8,
-      "obi_20_pct": -13.1,
-      "cvd_pct": -22.0,
-      "regime": "BULL_TREND",
-      "signal": "SHORT (Overbought RSI Exhaustion Fade)"
+      "price": 462.7,
+      "ema20_1h": 469.55,
+      "ema50_1h": 466.11,
+      "rsi14_1h": 38.4,
+      "obi_20_pct": -1.7,
+      "cvd_pct": 6.8,
+      "regime": "BEAR_TREND",
+      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     }
   ]
 }
