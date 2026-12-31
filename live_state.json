@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 01:00:18 UTC",
+  "updated_at": "2026-12-31 07:55:51 UTC",
   "wallet_address": "0x0A96Fe63357c83640445Fd1Ee9d210B334b94052",
   "earnings_monitor": {
     "total_wallet_usd": 0.16,
@@ -79,45 +79,45 @@
   "signals": [
     {
       "symbol": "BTCUSDT",
-      "price": 51196.97,
-      "ema20_1h": 49209.52,
-      "ema50_1h": 48811.09,
-      "rsi14_1h": 78.9,
-      "obi_20_pct": -71.7,
-      "cvd_pct": 36.8,
+      "price": 51240.54,
+      "ema20_1h": 50090.64,
+      "ema50_1h": 49321.84,
+      "rsi14_1h": 71.2,
+      "obi_20_pct": 84.1,
+      "cvd_pct": -85.7,
       "regime": "BULL_TREND",
       "signal": "SHORT (Overbought RSI Exhaustion Fade)"
     },
     {
       "symbol": "ETHUSDT",
-      "price": 1640.7,
-      "ema20_1h": 1582.03,
-      "ema50_1h": 1567.1,
-      "rsi14_1h": 79.0,
-      "obi_20_pct": -0.1,
-      "cvd_pct": 48.5,
+      "price": 1646.23,
+      "ema20_1h": 1611.65,
+      "ema50_1h": 1585.62,
+      "rsi14_1h": 71.9,
+      "obi_20_pct": -66.8,
+      "cvd_pct": -72.1,
       "regime": "BULL_TREND",
       "signal": "SHORT (Overbought RSI Exhaustion Fade)"
     },
     {
       "symbol": "SOLUSDT",
-      "price": 61.63,
-      "ema20_1h": 59.99,
-      "ema50_1h": 59.74,
-      "rsi14_1h": 69.3,
-      "obi_20_pct": -41.8,
-      "cvd_pct": -13.6,
+      "price": 61.08,
+      "ema20_1h": 60.52,
+      "ema50_1h": 60.07,
+      "rsi14_1h": 59.2,
+      "obi_20_pct": 7.6,
+      "cvd_pct": -45.8,
       "regime": "BULL_TREND",
-      "signal": "SHORT (Overbought RSI Exhaustion Fade)"
+      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "BNBUSDT",
-      "price": 472.3,
-      "ema20_1h": 461.44,
-      "ema50_1h": 460.02,
-      "rsi14_1h": 75.5,
-      "obi_20_pct": 23.7,
-      "cvd_pct": 56.3,
+      "price": 476.2,
+      "ema20_1h": 468.08,
+      "ema50_1h": 463.62,
+      "rsi14_1h": 69.8,
+      "obi_20_pct": -13.1,
+      "cvd_pct": -22.0,
       "regime": "BULL_TREND",
       "signal": "SHORT (Overbought RSI Exhaustion Fade)"
     }
