@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 12:44:13 UTC",
+  "updated_at": "2027-01-01 20:51:10 UTC",
   "wallet_address": "0x0A96Fe63357c83640445Fd1Ee9d210B334b94052",
   "earnings_monitor": {
     "total_wallet_usd": 0.16,
@@ -79,45 +79,45 @@
   "signals": [
     {
       "symbol": "BTCUSDT",
-      "price": 49439.48,
-      "ema20_1h": 49506.76,
-      "ema50_1h": 49480.99,
-      "rsi14_1h": 47.4,
-      "obi_20_pct": 93.0,
-      "cvd_pct": 9.3,
+      "price": 48959.61,
+      "ema20_1h": 49285.09,
+      "ema50_1h": 49417.89,
+      "rsi14_1h": 40.2,
+      "obi_20_pct": 84.4,
+      "cvd_pct": 29.1,
       "regime": "BEAR_TREND",
       "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "ETHUSDT",
-      "price": 1616.75,
-      "ema20_1h": 1605.58,
-      "ema50_1h": 1598.42,
-      "rsi14_1h": 57.6,
-      "obi_20_pct": 43.2,
-      "cvd_pct": 98.5,
+      "price": 1609.45,
+      "ema20_1h": 1610.3,
+      "ema50_1h": 1605.28,
+      "rsi14_1h": 50.1,
+      "obi_20_pct": -45.2,
+      "cvd_pct": 18.4,
       "regime": "BULL_TREND",
-      "signal": "LONG (Trend + Orderflow Aligned)"
+      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "SOLUSDT",
-      "price": 60.8,
-      "ema20_1h": 60.35,
-      "ema50_1h": 60.23,
-      "rsi14_1h": 56.9,
-      "obi_20_pct": -29.9,
-      "cvd_pct": 23.1,
+      "price": 60.67,
+      "ema20_1h": 60.56,
+      "ema50_1h": 60.43,
+      "rsi14_1h": 52.3,
+      "obi_20_pct": -3.5,
+      "cvd_pct": -4.7,
       "regime": "BULL_TREND",
       "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "BNBUSDT",
       "price": 463.5,
-      "ema20_1h": 464.19,
-      "ema50_1h": 464.16,
-      "rsi14_1h": 47.3,
-      "obi_20_pct": -16.1,
-      "cvd_pct": 12.0,
+      "ema20_1h": 464.01,
+      "ema50_1h": 464.32,
+      "rsi14_1h": 47.9,
+      "obi_20_pct": -8.4,
+      "cvd_pct": -53.7,
       "regime": "BEAR_TREND",
       "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     }
