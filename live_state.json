@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 01:58:06 UTC",
+  "updated_at": "2027-01-02 09:03:49 UTC",
   "wallet_address": "0x0A96Fe63357c83640445Fd1Ee9d210B334b94052",
   "earnings_monitor": {
     "total_wallet_usd": 0.16,
@@ -58,68 +58,68 @@
         "label": "Issue #45 - Dockerize Go App",
         "state": "OPEN",
         "comments": 0,
-        "url": "https://github.com/golang-cafe/job-board/pull/211"
+        "url": null
       },
       {
         "pr": 212,
         "label": "Issue #97 - $100 Twitter API v2 Scheduler",
         "state": "OPEN",
         "comments": 0,
-        "url": "https://github.com/golang-cafe/job-board/pull/212"
+        "url": null
       },
       {
         "pr": 213,
         "label": "Issue #91 - $100 LinkedIn Share Jobs API",
         "state": "OPEN",
         "comments": 0,
-        "url": "https://github.com/golang-cafe/job-board/pull/213"
+        "url": null
       }
     ]
   },
   "signals": [
     {
       "symbol": "BTCUSDT",
-      "price": 47209.22,
-      "ema20_1h": 48510.32,
-      "ema50_1h": 49081.2,
-      "rsi14_1h": 27.4,
-      "obi_20_pct": 72.6,
-      "cvd_pct": 91.3,
+      "price": 46999.82,
+      "ema20_1h": 47669.89,
+      "ema50_1h": 48569.68,
+      "rsi14_1h": 31.3,
+      "obi_20_pct": -45.3,
+      "cvd_pct": -40.1,
       "regime": "BEAR_TREND",
       "signal": "LONG (Oversold RSI Absorption Bounce)"
     },
     {
       "symbol": "ETHUSDT",
-      "price": 1548.9,
-      "ema20_1h": 1587.29,
-      "ema50_1h": 1596.77,
-      "rsi14_1h": 32.4,
-      "obi_20_pct": -35.9,
-      "cvd_pct": 60.8,
+      "price": 1526.76,
+      "ema20_1h": 1555.31,
+      "ema50_1h": 1578.46,
+      "rsi14_1h": 29.8,
+      "obi_20_pct": 85.4,
+      "cvd_pct": 42.7,
       "regime": "BEAR_TREND",
-      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
+      "signal": "LONG (Oversold RSI Absorption Bounce)"
     },
     {
       "symbol": "SOLUSDT",
-      "price": 58.18,
-      "ema20_1h": 59.73,
-      "ema50_1h": 60.1,
-      "rsi14_1h": 34.0,
-      "obi_20_pct": 4.2,
-      "cvd_pct": -29.1,
+      "price": 57.65,
+      "ema20_1h": 58.55,
+      "ema50_1h": 59.39,
+      "rsi14_1h": 35.4,
+      "obi_20_pct": 7.5,
+      "cvd_pct": 14.0,
       "regime": "BEAR_TREND",
       "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     },
     {
       "symbol": "BNBUSDT",
-      "price": 448.3,
-      "ema20_1h": 458.21,
-      "ema50_1h": 461.7,
-      "rsi14_1h": 30.0,
-      "obi_20_pct": 6.2,
-      "cvd_pct": -43.6,
+      "price": 447.1,
+      "ema20_1h": 451.95,
+      "ema50_1h": 457.8,
+      "rsi14_1h": 33.8,
+      "obi_20_pct": 1.9,
+      "cvd_pct": 13.2,
       "regime": "BEAR_TREND",
-      "signal": "LONG (Oversold RSI Absorption Bounce)"
+      "signal": "CASH / WAIT FOR HIGH-CONVICTION SETUP"
     }
   ]
 }
